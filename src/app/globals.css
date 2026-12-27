@@ -1,0 +1,301 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   Physical Sticker Dimensions (real mm units on screen AND in @media print)
+   ========================================================================== */
+
+.qhome-single-stage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.qhome-sheet {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 2mm;
+  background: #ffffff;
+  padding: 2mm;
+  margin: 0 auto;
+}
+
+.qhome-sheet-letter {
+  width: 199.9mm; /* 215.9mm - 2*8mm margin */
+}
+
+.qhome-sheet-a4 {
+  width: 194mm; /* 210mm - 2*8mm margin */
+}
+
+.qhome-sticker {
+  box-sizing: border-box;
+  background: #ffffff;
+  color: #000000;
+  border: 0.4mm solid #000000;
+  border-radius: 1.5mm;
+  overflow: hidden;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.qhome-cut-guide {
+  outline: 0.25mm dashed #666666;
+  outline-offset: 0.5mm;
+}
+
+/* 50mm x 50mm Square Label */
+.qhome-sticker-50x50 {
+  width: 50mm;
+  height: 50mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.qhome-sticker-50x50 .qhome-square-header {
+  background: #000000;
+  color: #ffffff;
+  padding: 1.2mm 1.8mm;
+  text-align: center;
+}
+
+.qhome-sticker-50x50 .qhome-square-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1mm;
+}
+
+.qhome-sticker-50x50 .qhome-sticker-icon {
+  width: 3mm;
+  height: 3mm;
+  flex-shrink: 0;
+}
+
+.qhome-sticker-50x50 .qhome-square-title {
+  font-size: 2.9mm;
+  line-height: 3.3mm;
+  font-weight: 800;
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.qhome-sticker-50x50 .qhome-square-sub {
+  font-size: 2mm;
+  line-height: 2.4mm;
+  margin-top: 0.4mm;
+  opacity: 0.92;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.qhome-sticker-50x50 .qhome-square-qr {
+  width: 34mm;
+  height: 34mm;
+  margin: 0.5mm auto;
+  background: #ffffff;
+}
+
+.qhome-sticker-50x50 .qhome-square-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2mm 1mm 2mm;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 1.8mm;
+  line-height: 2.2mm;
+  color: #111111;
+}
+
+/* 70mm x 70mm Large Emergency Placard */
+.qhome-sticker-70x70 {
+  width: 70mm;
+  height: 70mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.qhome-sticker-70x70 .qhome-square-header {
+  background: #000000;
+  color: #ffffff;
+  padding: 2mm 2.5mm;
+  text-align: center;
+}
+
+.qhome-sticker-70x70 .qhome-square-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5mm;
+}
+
+.qhome-sticker-70x70 .qhome-sticker-icon {
+  width: 4.2mm;
+  height: 4.2mm;
+  flex-shrink: 0;
+}
+
+.qhome-sticker-70x70 .qhome-square-title {
+  font-size: 4mm;
+  line-height: 4.6mm;
+  font-weight: 800;
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.qhome-sticker-70x70 .qhome-square-sub {
+  font-size: 2.7mm;
+  line-height: 3.2mm;
+  margin-top: 0.6mm;
+  opacity: 0.92;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.qhome-sticker-70x70 .qhome-square-qr {
+  width: 49mm;
+  height: 49mm;
+  margin: 0.8mm auto;
+  background: #ffffff;
+}
+
+.qhome-sticker-70x70 .qhome-square-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 3mm 1.5mm 3mm;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 2.3mm;
+  line-height: 2.8mm;
+  color: #111111;
+}
+
+/* 50mm x 30mm Horizontal Thermal Sticker */
+.qhome-sticker-50x30 {
+  width: 50mm;
+  height: 30mm;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  padding: 1.5mm;
+  gap: 1.5mm;
+}
+
+.qhome-sticker-50x30 .qhome-thermal-qr {
+  width: 26mm;
+  height: 26mm;
+  flex-shrink: 0;
+  align-self: center;
+  background: #ffffff;
+}
+
+.qhome-sticker-50x30 .qhome-thermal-meta {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-left: 0.25mm dashed #000000;
+  padding-left: 1.5mm;
+}
+
+.qhome-sticker-50x30 .qhome-thermal-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1mm;
+}
+
+.qhome-sticker-50x30 .qhome-sticker-icon {
+  width: 3mm;
+  height: 3mm;
+  margin-top: 0.2mm;
+  flex-shrink: 0;
+}
+
+.qhome-sticker-50x30 .qhome-thermal-title {
+  font-size: 2.6mm;
+  line-height: 3mm;
+  font-weight: 800;
+  text-transform: uppercase;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.qhome-sticker-50x30 .qhome-thermal-sub {
+  font-size: 2mm;
+  line-height: 2.4mm;
+  color: #111111;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.qhome-sticker-50x30 .qhome-thermal-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 1.7mm;
+  line-height: 2mm;
+  color: #222222;
+}
+
+/* ==========================================================================
+   Strict Physical Print Rules (ONLY mm / cm units — ZERO px units)
+   ========================================================================== */
+@media print {
+  html,
+  body {
+    margin: 0mm !important;
+    padding: 0mm !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    width: auto !important;
+    height: auto !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .qhome-single-stage {
+    display: block !important;
+    margin: 0mm !important;
+    padding: 0mm !important;
+  }
+
+  .qhome-sheet {
+    margin: 0mm !important;
+    padding: 0mm !important;
+    gap: 0.2cm !important;
+    width: 100% !important;
+  }
+
+  .qhome-sticker {
+    border-width: 0.35mm !important;
+    border-color: #000000 !important;
+    box-shadow: none !important;
+  }
+
+  .qhome-cut-guide {
+    outline: 0.25mm dashed #666666 !important;
+    outline-offset: 0.4mm !important;
+  }
+}
